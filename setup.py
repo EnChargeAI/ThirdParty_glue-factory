@@ -1,12 +1,12 @@
 # Explicit metadata so that old setuptools (<61, e.g. Ubuntu 22.04's apt 59.6.0
 # used by pip 22.0.2 build isolation) does not fall back to name "UNKNOWN".
 # Keep in sync with pyproject.toml.
-from setuptools import find_packages, setup
+from setuptools import find_namespace_packages, setup
 
 setup(
     name="gluefactory",
     version="0.0",
-    packages=find_packages(include=["gluefactory*"]),
+    packages=find_namespace_packages(include=["gluefactory*"]),
     package_data={
         "gluefactory": ["datasets/megadepth_scene_lists/*.txt", "configs/*.yaml"]
     },

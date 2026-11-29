@@ -52,6 +52,7 @@ dev = ["black", "flake8", "isort", "parameterized"]
 
 [tool.setuptools.packages.find]
 include = ["gluefactory*"]
+namespaces = true
 
 [tool.setuptools.package-data]
 gluefactory = ["datasets/megadepth_scene_lists/*.txt", "configs/*.yaml"]
